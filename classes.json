@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1773406088103",
+    "className": "cs02",
+    "zoomLink": "https://us05web.zoom.us/j/89230419658?pwd=pthjBbEdGYoVR49lhG08yrb8NIITVq.1",
+    "classTime": "17:49",
+    "status": "upcoming",
+    "createdAt": "2026-03-13T12:48:08.103Z"
+  },
+  {
+    "id": "1773406370226",
+    "className": "cs01",
+    "zoomLink": "https://us05web.zoom.us/j/89230419658?pwd=pthjBbEdGYoVR49lhG08yrb8NIITVq.1",
+    "classTime": "17:54",
+    "status": "upcoming",
+    "createdAt": "2026-03-13T12:52:50.226Z"
+  }
+]
